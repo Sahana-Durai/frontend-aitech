@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS – Premium Futuristic Store</title>
+  <meta name="description" content="Shop the future. Premium tech, fashion, and lifestyle products." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-logo">NEXUS</div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- Toast Container -->
+<div id="toast-container"></div>
+
+<!-- Back to Top -->
+<button id="back-to-top" aria-label="Back to top">↑</button>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">NEXUS</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-actions">
+    <div class="nav-search-wrap">
+      <span class="nav-search-icon">🔍</span>
+      <input type="search" class="nav-search" placeholder="Search products..." aria-label="Search" />
+    </div>
+    <button class="nav-btn" id="theme-toggle" aria-label="Toggle theme">☀️</button>
+    <a href="cart.html" class="nav-btn" aria-label="Cart" style="position:relative">
+      🛒<span class="cart-badge" style="display:none">0</span>
+    </a>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="products.html">Products</a>
+  <a href="cart.html">Cart</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+  <div class="hero-orb hero-orb-3"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      New Collection 2025
+    </div>
+    <h1 class="hero-title">
+      <span class="line">Shop the</span>
+      <span class="line gradient-text">Future.</span>
+      <span class="line">Live Premium.</span>
+    </h1>
+    <p class="hero-desc">Discover curated tech, fashion, and lifestyle products designed for those who demand the extraordinary.</p>
+    <div class="hero-actions">
+      <a href="products.html" class="btn btn-primary">Explore Collection →</a>
+      <a href="#featured" class="btn btn-outline">View Featured</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-num"><span data-count="12000" data-suffix="+">0</span></div>
+        <div class="hero-stat-label">Products</div>
+      </div>
+      <div>
+        <div class="hero-stat-num"><span data-count="98" data-suffix="%">0</span></div>
+        <div class="hero-stat-label">Satisfaction</div>
+      </div>
+      <div>
+        <div class="hero-stat-num"><span data-count="50000" data-suffix="+">0</span></div>
+        <div class="hero-stat-label">Customers</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-float-card">
+      <div class="hero-float-card-img">🎧</div>
+      <div class="hero-float-card-name">Quantum Pro</div>
+      <div class="hero-float-card-price">₹24,999</div>
+    </div>
+  </div>
+</section>
+
+<!-- Categories -->
+<section style="padding:80px 5%;">
+  <div class="section-header">
+    <div class="section-tag reveal">Browse by Category</div>
+    <h2 class="section-title reveal">Shop by <span class="gradient-text">Category</span></h2>
+    <p class="section-desc reveal">Find exactly what you're looking for across our curated collections.</p>
+  </div>
+  <div class="categories-grid" id="categories-grid"></div>
+</section>
+
+<!-- Featured Products -->
+<section id="featured" class="bg-section" style="padding:80px 5%;">
+  <div class="section-header">
+    <div class="section-tag reveal">Handpicked for You</div>
+    <h2 class="section-title reveal">Featured <span class="gradient-text">Products</span></h2>
+    <p class="section-desc reveal">Our most loved items, selected for quality and innovation.</p>
+  </div>
+  <div class="products-grid" id="featured-grid"></div>
+  <div style="text-align:center;margin-top:48px">
+    <a href="products.html" class="btn btn-outline reveal">View All Products →</a>
+  </div>
+</section>
+
+<!-- Featured Banner -->
+<section style="padding:40px 5%;">
+  <div class="featured-banner reveal">
+    <div>
+      <span class="featured-tag">🔥 Limited Offer</span>
+      <h2 class="featured-title">Quantum Pro<br>Headphones</h2>
+      <p class="featured-desc">Experience audio like never before. 40-hour battery, ANC, and spatial sound.</p>
+      <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+        <a href="product-detail.html?id=1" class="btn btn-primary">Shop Now – ₹24,999</a>
+        <span style="color:var(--text-muted);text-decoration:line-through;font-size:0.9rem">Was ₹33,299</span>
+      </div>
+    </div>
+    <div class="featured-visual">🎧</div>
+  </div>
+</section>
+
+<!-- Trending -->
+<section style="padding:80px 5%;">
+  <div class="section-header">
+    <div class="section-tag reveal">What's Hot</div>
+    <h2 class="section-title reveal">Trending <span class="gradient-text">Now</span></h2>
+  </div>
+  <div class="products-grid" id="trending-grid"></div>
+</section>
+
+<!-- Testimonials -->
+<section class="bg-section" style="padding:80px 5%;">
+  <div class="section-header">
+    <div class="section-tag reveal">Customer Love</div>
+    <h2 class="section-title reveal">What People <span class="gradient-text">Say</span></h2>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card reveal">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"The Quantum Pro headphones completely changed my music experience. The sound quality is absolutely incredible and the build feels premium."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">A</div>
+        <div><div class="testimonial-name">Alex Chen</div><div class="testimonial-role">Music Producer</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"Fast shipping, beautiful packaging, and the NexWatch Ultra is exactly as described. Highly recommend NEXUS for premium tech."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">S</div>
+        <div><div class="testimonial-name">Sarah Kim</div><div class="testimonial-role">Tech Enthusiast</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"The Nebula shoes are the most comfortable I've ever worn. The design is futuristic and I get compliments everywhere I go."</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">M</div>
+        <div><div class="testimonial-name">Marcus Rivera</div><div class="testimonial-role">Athlete</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<div class="newsletter-section reveal">
+  <h2 class="newsletter-title">Stay in the <span class="gradient-text">Loop</span></h2>
+  <p class="newsletter-desc">Get exclusive deals, new arrivals, and insider access delivered to your inbox.</p>
+  <form class="newsletter-form" id="newsletter-form">
+    <input type="email" class="newsletter-input" placeholder="Enter your email address" required />
+    <button type="submit" class="btn btn-primary">Subscribe</button>
+  </form>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="nav-logo" style="font-size:1.3rem">NEXUS</div>
+      <p class="footer-brand-desc">The future of shopping. Premium products, curated for those who demand the best.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-btn" aria-label="Twitter">𝕏</a>
+        <a href="#" class="social-btn" aria-label="Instagram">📸</a>
+        <a href="#" class="social-btn" aria-label="YouTube">▶</a>
+        <a href="#" class="social-btn" aria-label="Discord">💬</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-heading">Shop</div>
+      <div class="footer-links">
+        <a href="products.html">All Products</a>
+        <a href="products.html?cat=electronics">Electronics</a>
+        <a href="products.html?cat=fashion">Fashion</a>
+        <a href="products.html?cat=accessories">Accessories</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-heading">Support</div>
+      <div class="footer-links">
+        <a href="contact.html">Contact Us</a>
+        <a href="#">FAQ</a>
+        <a href="#">Shipping Policy</a>
+        <a href="#">Returns</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-heading">Company</div>
+      <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">Careers</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 NEXUS Store. All rights reserved.</span>
+    <span>Made with ❤️ for the future</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

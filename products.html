@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products – NEXUS Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="loader"><div class="loader-logo">NEXUS</div><div class="loader-bar"><div class="loader-bar-fill"></div></div></div>
+<div id="toast-container"></div>
+<button id="back-to-top" aria-label="Back to top">↑</button>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">NEXUS</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-actions">
+    <div class="nav-search-wrap">
+      <span class="nav-search-icon">🔍</span>
+      <input type="search" class="nav-search" placeholder="Search products..." aria-label="Search" />
+    </div>
+    <button class="nav-btn" id="theme-toggle" aria-label="Toggle theme">☀️</button>
+    <a href="cart.html" class="nav-btn" style="position:relative">🛒<span class="cart-badge" style="display:none">0</span></a>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">Home</a><a href="products.html">Products</a>
+  <a href="cart.html">Cart</a><a href="contact.html">Contact</a>
+</div>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-breadcrumb">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <span>Products</span>
+  </div>
+  <h1 class="page-hero-title">All <span class="gradient-text">Products</span></h1>
+</div>
+
+<!-- Products Layout -->
+<div class="products-layout">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <!-- Search -->
+    <div class="sidebar-card">
+      <div class="sidebar-title">Search</div>
+      <div style="position:relative">
+        <span style="position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--text-muted)">🔍</span>
+        <input type="search" id="products-search" class="form-input" placeholder="Search products..." style="padding-left:36px;width:100%" />
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <div class="sidebar-card">
+      <div class="sidebar-title">Category</div>
+      <div class="filter-option active" data-cat="all">
+        <div class="filter-checkbox"></div>
+        <span class="filter-label">All Products</span>
+        <span class="filter-count">12</span>
+      </div>
+      <div class="filter-option" data-cat="electronics">
+        <div class="filter-checkbox"></div>
+        <span class="filter-label">⚡ Electronics</span>
+        <span class="filter-count">6</span>
+      </div>
+      <div class="filter-option" data-cat="fashion">
+        <div class="filter-checkbox"></div>
+        <span class="filter-label">👗 Fashion</span>
+        <span class="filter-count">3</span>
+      </div>
+      <div class="filter-option" data-cat="accessories">
+        <div class="filter-checkbox"></div>
+        <span class="filter-label">🎯 Accessories</span>
+        <span class="filter-count">2</span>
+      </div>
+      <div class="filter-option" data-cat="home">
+        <div class="filter-checkbox"></div>
+        <span class="filter-label">🏠 Home & Living</span>
+        <span class="filter-count">2</span>
+      </div>
+    </div>
+
+    <!-- Price Range -->
+    <div class="sidebar-card">
+      <div class="sidebar-title">Price Range</div>
+      <div class="price-range-wrap">
+        <input type="range" id="price-range" class="price-range" min="0" max="50000" value="50000" />
+        <div class="price-labels">
+          <span>₹0</span>
+          <span id="price-label">₹0 – ₹50,000</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rating Filter -->
+    <div class="sidebar-card">
+      <div class="sidebar-title">Min Rating</div>
+      <div class="filter-option" data-rating="4.5">
+        <div class="filter-checkbox"></div>
+        <span class="filter-label">★★★★★ 4.5+</span>
+      </div>
+      <div class="filter-option" data-rating="4.0">
+        <div class="filter-checkbox"></div>
+        <span class="filter-label">★★★★☆ 4.0+</span>
+      </div>
+      <div class="filter-option" data-rating="3.5">
+        <div class="filter-checkbox"></div>
+        <span class="filter-label">★★★½☆ 3.5+</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main>
+    <div class="products-toolbar">
+      <span class="products-count" id="products-count">12 products found</span>
+      <select id="sort-select" class="sort-select">
+        <option value="default">Sort: Featured</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="rating">Highest Rated</option>
+        <option value="newest">Newest First</option>
+      </select>
+    </div>
+    <div class="products-grid" id="products-grid"></div>
+  </main>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="nav-logo" style="font-size:1.3rem">NEXUS</div>
+      <p class="footer-brand-desc">The future of shopping. Premium products, curated for those who demand the best.</p>
+    </div>
+    <div><div class="footer-heading">Shop</div><div class="footer-links"><a href="products.html">All Products</a><a href="products.html?cat=electronics">Electronics</a><a href="products.html?cat=fashion">Fashion</a></div></div>
+    <div><div class="footer-heading">Support</div><div class="footer-links"><a href="contact.html">Contact Us</a><a href="#">FAQ</a><a href="#">Returns</a></div></div>
+    <div><div class="footer-heading">Company</div><div class="footer-links"><a href="#">About Us</a><a href="#">Privacy Policy</a><a href="#">Terms</a></div></div>
+  </div>
+  <div class="footer-bottom"><span>© 2025 NEXUS Store.</span><span>Made with ❤️</span></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
